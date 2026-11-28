@@ -4,7 +4,7 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import br.edu.iftm.estudo_trabalho_3.application.KidDAO
+import br.edu.iftm.estudo_trabalho_3.adapters.repositories.out.KidRepositorySQLite
 import br.edu.iftm.estudo_trabalho_3.domain.Kid
 
 @Database(
@@ -14,7 +14,7 @@ import br.edu.iftm.estudo_trabalho_3.domain.Kid
 )
 abstract class AppDataBaseSQLite : RoomDatabase() {
 
-    abstract fun kidDAO(): KidDAO
+    abstract fun kidRepositorySQLite(): KidRepositorySQLite
 
     companion object{
         @Volatile private var INSTANCE: AppDataBaseSQLite? = null
