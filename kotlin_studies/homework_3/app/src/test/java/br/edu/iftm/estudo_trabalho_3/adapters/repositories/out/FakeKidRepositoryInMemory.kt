@@ -1,7 +1,7 @@
 package br.edu.iftm.estudo_trabalho_3.adapters.repositories.out
 
-import br.edu.iftm.estudo_trabalho_3.application.ports.KidRepository
 import br.edu.iftm.estudo_trabalho_3.domain.Kid
+import br.edu.iftm.estudo_trabalho_3.application.ports.KidRepository
 
 class FakeKidRepositoryInMemory(private val kid_list: List<Kid>) : KidRepository{
 
