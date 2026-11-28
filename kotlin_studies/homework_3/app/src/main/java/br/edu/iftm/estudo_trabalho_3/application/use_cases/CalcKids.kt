@@ -3,11 +3,7 @@ package br.edu.iftm.estudo_trabalho_3.application.use_cases
 import br.edu.iftm.estudo_trabalho_3.application.ports.KidRepository
 import br.edu.iftm.estudo_trabalho_3.domain.Kid
 
-class CalcKids {
-
-    private lateinit var kid_repository: KidRepository
-
-
+class CalcKids(private val kid_repository: KidRepository) {
 
     suspend fun exec(): Int{
         val kid_list: List<Kid> = kid_repository.search_all()
