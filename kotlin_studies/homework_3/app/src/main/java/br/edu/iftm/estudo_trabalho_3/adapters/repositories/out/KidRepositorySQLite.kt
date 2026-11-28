@@ -14,10 +14,10 @@ interface KidRepositorySQLite: KidRepository {
     override suspend fun delete_by_kid_cpf(cpf: String)
 
     @Insert
-    override suspend fun save(kid: Kid): Long
+    override suspend fun save(kid: Kid)
 
     @Update
-    override suspend fun update(kid: Kid): Long
+    override suspend fun update(kid: Kid)
 
     @Query("SELECT * FROM kid_table where kid_cpf = :cpf")
     override suspend fun search_by_kid_cpf(cpf: String): Kid

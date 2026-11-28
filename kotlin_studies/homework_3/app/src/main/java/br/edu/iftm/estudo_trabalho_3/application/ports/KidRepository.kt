@@ -4,9 +4,9 @@ import br.edu.iftm.estudo_trabalho_3.domain.Kid
 
 interface KidRepository{
 
-    suspend fun save(kid: Kid): Long
+    suspend fun save(kid: Kid)
     suspend fun delete_by_kid_cpf(cpf: String)
-    suspend fun update(kid: Kid): Long
+    suspend fun update(kid: Kid)
     suspend fun search_by_kid_cpf(cpf: String): Kid
     suspend fun search_by_kid_parent_cpf(kid_parent_cpf: String): Kid
 

@@ -5,7 +5,7 @@ import br.edu.iftm.estudo_trabalho_3.application.ports.KidRepository
 
 class FakeKidRepositoryInMemory(private val kid_list: List<Kid>) : KidRepository{
 
-    override suspend fun save(kid: Kid): Long {
+    override suspend fun save(kid: Kid) {
         TODO()
     }
 
@@ -13,7 +13,7 @@ class FakeKidRepositoryInMemory(private val kid_list: List<Kid>) : KidRepository
         TODO("Not yet implemented")
     }
 
-    override suspend fun update(kid: Kid): Long {
+    override suspend fun update(kid: Kid){
         TODO("Not yet implemented")
     }
 
